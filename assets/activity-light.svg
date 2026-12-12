@@ -28,36 +28,36 @@
   <text x="53" y="209" text-anchor="end" font-size="11" fill="#656d76" font-family="Consolas, monospace">0</text>
 
   <!-- Vùng đổ màu bên dưới sóng -->
-  <path d="M 65.0,205.0 C 71.1,205.0 89.6,205.0 101.9,205.0 C 114.2,205.0 126.5,205.0 138.8,205.0 C 151.1,205.0 163.4,205.0 175.7,205.0 C 188.0,205.0 200.3,208.5 212.6,205.0 C 224.9,201.5 237.2,195.6 249.5,183.8 C 261.8,172.1 274.1,132.1 286.4,134.4 C 298.7,136.8 311.0,190.9 323.3,197.9 C 335.6,205.0 347.9,181.5 360.2,176.8 C 372.5,172.1 384.8,174.4 397.1,169.7 C 409.4,165.0 421.7,145.0 434.0,148.5 C 446.3,152.1 458.6,181.5 470.9,190.9 C 483.2,200.3 495.5,203.8 507.8,205.0 C 520.1,206.2 532.4,202.6 544.7,197.9 C 557.0,193.2 569.3,176.8 581.6,176.8 C 593.9,176.8 606.1,193.2 618.4,197.9 C 630.7,202.6 643.0,203.8 655.3,205.0 C 667.6,206.2 679.9,209.7 692.2,205.0 C 704.5,200.3 716.8,179.1 729.1,176.8 C 741.4,174.4 753.7,186.2 766.0,190.9 C 778.3,195.6 790.6,202.6 802.9,205.0 C 815.2,207.4 827.5,219.1 839.8,205.0 C 852.1,190.9 864.4,140.3 876.7,120.3 C 889.0,100.3 901.3,70.9 913.6,85.0 C 925.9,99.1 938.2,185.0 950.5,205.0 C 962.8,225.0 975.1,205.0 987.4,205.0 C 999.7,205.0 1012.0,219.1 1024.3,205.0 C 1036.6,190.9 1048.9,120.3 1061.2,120.3 C 1073.5,120.3 1085.8,190.9 1098.1,205.0 C 1110.4,219.1 1128.9,205.0 1135.0,205.0 L 1135.0,205 L 65.0,205 Z" fill="url(#actGrad_light)"/>
+  <path d="M 65.0,205.0 C 71.1,205.0 89.6,205.0 101.9,205.0 C 114.2,205.0 126.5,205.0 138.8,205.0 C 151.1,205.0 163.4,208.5 175.7,205.0 C 188.0,201.5 200.3,195.6 212.6,183.8 C 224.9,172.1 237.2,132.1 249.5,134.4 C 261.8,136.8 274.1,190.9 286.4,197.9 C 298.7,205.0 311.0,181.5 323.3,176.8 C 335.6,172.1 347.9,174.4 360.2,169.7 C 372.5,165.0 384.8,145.0 397.1,148.5 C 409.4,152.1 421.7,181.5 434.0,190.9 C 446.3,200.3 458.6,203.8 470.9,205.0 C 483.2,206.2 495.5,202.6 507.8,197.9 C 520.1,193.2 532.4,176.8 544.7,176.8 C 557.0,176.8 569.3,193.2 581.6,197.9 C 593.9,202.6 606.1,203.8 618.4,205.0 C 630.7,206.2 643.0,209.7 655.3,205.0 C 667.6,200.3 679.9,179.1 692.2,176.8 C 704.5,174.4 716.8,186.2 729.1,190.9 C 741.4,195.6 753.7,202.6 766.0,205.0 C 778.3,207.4 790.6,219.1 802.9,205.0 C 815.2,190.9 827.5,140.3 839.8,120.3 C 852.1,100.3 864.4,70.9 876.7,85.0 C 889.0,99.1 901.3,185.0 913.6,205.0 C 925.9,225.0 938.2,205.0 950.5,205.0 C 962.8,205.0 975.1,219.1 987.4,205.0 C 999.7,190.9 1012.0,120.3 1024.3,120.3 C 1036.6,120.3 1048.9,190.9 1061.2,205.0 C 1073.5,219.1 1085.8,205.0 1098.1,205.0 C 1110.4,205.0 1128.9,205.0 1135.0,205.0 L 1135.0,205 L 65.0,205 Z" fill="url(#actGrad_light)"/>
 
   <!-- Đường sóng nhịp tim -->
-  <path d="M 65.0,205.0 C 71.1,205.0 89.6,205.0 101.9,205.0 C 114.2,205.0 126.5,205.0 138.8,205.0 C 151.1,205.0 163.4,205.0 175.7,205.0 C 188.0,205.0 200.3,208.5 212.6,205.0 C 224.9,201.5 237.2,195.6 249.5,183.8 C 261.8,172.1 274.1,132.1 286.4,134.4 C 298.7,136.8 311.0,190.9 323.3,197.9 C 335.6,205.0 347.9,181.5 360.2,176.8 C 372.5,172.1 384.8,174.4 397.1,169.7 C 409.4,165.0 421.7,145.0 434.0,148.5 C 446.3,152.1 458.6,181.5 470.9,190.9 C 483.2,200.3 495.5,203.8 507.8,205.0 C 520.1,206.2 532.4,202.6 544.7,197.9 C 557.0,193.2 569.3,176.8 581.6,176.8 C 593.9,176.8 606.1,193.2 618.4,197.9 C 630.7,202.6 643.0,203.8 655.3,205.0 C 667.6,206.2 679.9,209.7 692.2,205.0 C 704.5,200.3 716.8,179.1 729.1,176.8 C 741.4,174.4 753.7,186.2 766.0,190.9 C 778.3,195.6 790.6,202.6 802.9,205.0 C 815.2,207.4 827.5,219.1 839.8,205.0 C 852.1,190.9 864.4,140.3 876.7,120.3 C 889.0,100.3 901.3,70.9 913.6,85.0 C 925.9,99.1 938.2,185.0 950.5,205.0 C 962.8,225.0 975.1,205.0 987.4,205.0 C 999.7,205.0 1012.0,219.1 1024.3,205.0 C 1036.6,190.9 1048.9,120.3 1061.2,120.3 C 1073.5,120.3 1085.8,190.9 1098.1,205.0 C 1110.4,219.1 1128.9,205.0 1135.0,205.0" fill="none" stroke="#0969da" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 65.0,205.0 C 71.1,205.0 89.6,205.0 101.9,205.0 C 114.2,205.0 126.5,205.0 138.8,205.0 C 151.1,205.0 163.4,208.5 175.7,205.0 C 188.0,201.5 200.3,195.6 212.6,183.8 C 224.9,172.1 237.2,132.1 249.5,134.4 C 261.8,136.8 274.1,190.9 286.4,197.9 C 298.7,205.0 311.0,181.5 323.3,176.8 C 335.6,172.1 347.9,174.4 360.2,169.7 C 372.5,165.0 384.8,145.0 397.1,148.5 C 409.4,152.1 421.7,181.5 434.0,190.9 C 446.3,200.3 458.6,203.8 470.9,205.0 C 483.2,206.2 495.5,202.6 507.8,197.9 C 520.1,193.2 532.4,176.8 544.7,176.8 C 557.0,176.8 569.3,193.2 581.6,197.9 C 593.9,202.6 606.1,203.8 618.4,205.0 C 630.7,206.2 643.0,209.7 655.3,205.0 C 667.6,200.3 679.9,179.1 692.2,176.8 C 704.5,174.4 716.8,186.2 729.1,190.9 C 741.4,195.6 753.7,202.6 766.0,205.0 C 778.3,207.4 790.6,219.1 802.9,205.0 C 815.2,190.9 827.5,140.3 839.8,120.3 C 852.1,100.3 864.4,70.9 876.7,85.0 C 889.0,99.1 901.3,185.0 913.6,205.0 C 925.9,225.0 938.2,205.0 950.5,205.0 C 962.8,205.0 975.1,219.1 987.4,205.0 C 999.7,190.9 1012.0,120.3 1024.3,120.3 C 1036.6,120.3 1048.9,190.9 1061.2,205.0 C 1073.5,219.1 1085.8,205.0 1098.1,205.0 C 1110.4,205.0 1128.9,205.0 1135.0,205.0" fill="none" stroke="#0969da" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Các điểm hoạt động & hiệu ứng radar -->
-  <circle cx="249.5" cy="183.8" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="286.4" cy="134.4" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="323.3" cy="197.9" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="360.2" cy="176.8" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="397.1" cy="169.7" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="434.0" cy="148.5" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="470.9" cy="190.9" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="544.7" cy="197.9" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="581.6" cy="176.8" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="618.4" cy="197.9" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="729.1" cy="176.8" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="766.0" cy="190.9" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="876.7" cy="120.3" r="4.5" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="913.6" cy="85.0" r="4.5" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="1061.2" cy="120.3" r="4.5" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="913.6" cy="85.0" r="8" fill="none" stroke="#0969da" stroke-width="1.5" opacity="0.6"><animate attributeName="r" values="4;14;4" dur="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0.1;0.8" dur="2.5s" repeatCount="indefinite"/></circle>
+  <circle cx="212.6" cy="183.8" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="249.5" cy="134.4" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="286.4" cy="197.9" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="323.3" cy="176.8" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="360.2" cy="169.7" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="397.1" cy="148.5" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="434.0" cy="190.9" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="507.8" cy="197.9" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="544.7" cy="176.8" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="581.6" cy="197.9" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="692.2" cy="176.8" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="729.1" cy="190.9" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="839.8" cy="120.3" r="4.5" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="876.7" cy="85.0" r="4.5" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1024.3" cy="120.3" r="4.5" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<circle cx="876.7" cy="85.0" r="8" fill="none" stroke="#0969da" stroke-width="1.5" opacity="0.6"><animate attributeName="r" values="4;14;4" dur="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0.1;0.8" dur="2.5s" repeatCount="indefinite"/></circle>
 
 
   <!-- Nhãn ngày trục X -->
-  <text x="65.0" y="226" text-anchor="middle" font-size="11" fill="#656d76" font-family="Consolas, monospace">11/12</text>
-<text x="286.4" y="226" text-anchor="middle" font-size="11" fill="#656d76" font-family="Consolas, monospace">11/18</text>
-<text x="507.8" y="226" text-anchor="middle" font-size="11" fill="#656d76" font-family="Consolas, monospace">11/24</text>
-<text x="729.1" y="226" text-anchor="middle" font-size="11" fill="#656d76" font-family="Consolas, monospace">11/30</text>
-<text x="950.5" y="226" text-anchor="middle" font-size="11" fill="#656d76" font-family="Consolas, monospace">12/06</text>
-<text x="1135.0" y="226" text-anchor="middle" font-size="11" fill="#656d76" font-family="Consolas, monospace">12/11</text>
+  <text x="65.0" y="226" text-anchor="middle" font-size="11" fill="#656d76" font-family="Consolas, monospace">11/13</text>
+<text x="286.4" y="226" text-anchor="middle" font-size="11" fill="#656d76" font-family="Consolas, monospace">11/19</text>
+<text x="507.8" y="226" text-anchor="middle" font-size="11" fill="#656d76" font-family="Consolas, monospace">11/25</text>
+<text x="729.1" y="226" text-anchor="middle" font-size="11" fill="#656d76" font-family="Consolas, monospace">12/01</text>
+<text x="950.5" y="226" text-anchor="middle" font-size="11" fill="#656d76" font-family="Consolas, monospace">12/07</text>
+<text x="1135.0" y="226" text-anchor="middle" font-size="11" fill="#656d76" font-family="Consolas, monospace">12/12</text>
 
 </svg>
